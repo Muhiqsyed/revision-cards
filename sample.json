@@ -1,0 +1,4 @@
+[
+  {"id":"tcp","question":"What does TCP provide to applications?","answer":"An ordered, reliable byte stream.","due":"2026-12-17","stage":1},
+  {"id":"dns","question":"What resource record maps a hostname to an IPv6 address?","answer":"AAAA.","due":"2026-12-18","stage":0}
+]
